@@ -1,7 +1,14 @@
 [
+  "AGameOfThronesTheBoardGame_Data/Managed/AsmodeeNet.dll.xdelta",
   "AGameOfThronesTheBoardGame_Data/Managed/core-localization.dll.xdelta",
   "AGameOfThronesTheBoardGame_Data/Managed/iron-client.dll.xdelta",
+  "AGameOfThronesTheBoardGame_Data/StreamingAssets/Localization/de_DE.txt.xdelta",
+  "AGameOfThronesTheBoardGame_Data/StreamingAssets/Localization/en_US.txt.xdelta",
+  "AGameOfThronesTheBoardGame_Data/StreamingAssets/Localization/es_ES.txt.xdelta",
+  "AGameOfThronesTheBoardGame_Data/StreamingAssets/Localization/fr_FR.txt.xdelta",
+  "AGameOfThronesTheBoardGame_Data/StreamingAssets/Localization/it_IT.txt.xdelta",
   "AGameOfThronesTheBoardGame_Data/StreamingAssets/Localization/ru_RU.txt",
+  "AGameOfThronesTheBoardGame_Data/StreamingAssets/Localization/uk_UA.txt",
   "AGameOfThronesTheBoardGame_Data/level2.xdelta",
   "AGameOfThronesTheBoardGame_Data/russian_fonts.bundle"
 ]

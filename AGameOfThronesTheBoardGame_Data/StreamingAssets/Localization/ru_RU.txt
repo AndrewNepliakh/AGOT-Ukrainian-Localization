@@ -781,6 +781,7 @@ settings.match.resign=Штраф
 settings.match.returnToMenu=Сохранить и выйти
 settings.video.confirmOrRevert=Хотите сохранить новое разрешение? (Разрешение автоматически вернется через {0} секунд)
 settings.language=Язык
+settings.languages.ukrainian=Украинский
 settings.languages.english=Английский
 settings.languages.german=Немецкий
 settings.languages.french=Французский
