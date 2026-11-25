@@ -1,3 +1,4 @@
+using Microsoft.Win32;
 
 using System.Text;
 using System.Text.Json;
@@ -248,8 +249,29 @@ internal static class Program
             }
 
             Console.WriteLine();
+            // Set Ukrainian for the current Windows user after a successful installation.
+            try
+            {
+                if (OperatingSystem.IsWindows())
+                {
+                    using var key = Registry.CurrentUser.OpenSubKey(
+                        @"SOFTWARE\Dire Wolf Digital\A Game of Thrones_ The Board Game",
+                        writable: true);
+
+                    if (key != null)
+                    {
+                        key.SetValue("SavedLocale_h2388595624", 0, RegistryValueKind.DWord);
+                        Console.WriteLine("Мову гри встановлено: українська.");
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                Console.Error.WriteLine("УВАГА: Не вдалося змінити збережену мову: " + e.Message);
+                Console.Error.WriteLine("За потреби виберіть українську мову в налаштуваннях гри.");
+            }
+
             Console.WriteLine("Українську локалізацію встановлено. Російська мова також доступна в налаштуваннях.");
-            Console.WriteLine("Мова за замовчуванням: українська.");
             Console.WriteLine($"Для видалення запустіть {InstallerName} --restore");
 
             return 0;

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AGoT_UA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a10621fa52be4547f52f2e3e5c77ef25f07698a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdff8eb663adb9740e68f734fd957b9c6bbbd9d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("AGoT_UA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AGoT_UA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
