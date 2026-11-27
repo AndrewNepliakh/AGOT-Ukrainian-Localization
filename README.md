@@ -7,7 +7,8 @@
 - Windows 10/11 (x64).
 - macOS (Apple Silicon та Intel).
 
-[Завантажити українізатор — GitHub Releases](https://github.com/AndrewNepliakh/AGOT-Ukrainian-Localization/releases)
+- [Windows 10/11 — v1.0.0](https://github.com/AndrewNepliakh/AGOT-Ukrainian-Localization/releases/tag/v1.0.0)
+- [macOS (Apple Silicon / Intel) — v1.1.0](https://github.com/AndrewNepliakh/AGOT-Ukrainian-Localization/releases/tag/v1.1.0)
 
 **Важливо:** українізатор встановлюється на оригінальну, незмінену версію гри.
 
