@@ -87,7 +87,7 @@ internal static class Program
 
         if (Directory.Exists(backup))
             throw new Exception(
-                "Резервна копія вже існує. Спочатку виконайте --restore."
+                "Резервна копія вже існує. Спочатку відновіть оригінальну гру."
             );
 
         return Install(root, backup, markerPath);
@@ -310,7 +310,6 @@ internal static class Program
             Console.WriteLine("Мову гри встановлено: українська.");
             Console.WriteLine("Українську локалізацію встановлено.");
             Console.WriteLine("Російська мова також доступна в налаштуваннях.");
-            Console.WriteLine($"Для видалення запустіть {InstallerName} --restore");
 
             return 0;
         }
